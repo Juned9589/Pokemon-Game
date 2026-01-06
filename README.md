@@ -1,16 +1,54 @@
-# React + Vite
+🎮 Pokémon Guess Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Pokémon guessing game built with React and Tailwind CSS, focused on clean UI, responsive design, and smooth user interactions.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+📌 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Pokémon Guess Game is a frontend-focused project where users guess the correct Pokémon from multiple options. The game includes a scoring system and limited lives, designed to showcase modern React UI development and responsive design skills.
 
-## Expanding the ESLint configuration
+✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Pokémon guessing with multiple options
+
+3 lives system
+
+Score tracking (0–100)
+
+Modern Gen-Z inspired UI
+
+Fully responsive & mobile-first
+
+Smooth hover and click animations
+
+🛠️ Tech Stack
+
+React.js
+
+Tailwind CSS
+
+JavaScript (ES6+)
+
+Vite
+
+Vercel (Deployment)
+
+🧑‍💻 Learning Outcomes
+
+Component-based UI development in React
+
+Responsive layouts using Tailwind CSS
+
+Clean project structure and reusable components
+
+👤 Author
+
+Juned Bhutto
+Frontend Developer
+
+GitHub: https://github.com/Juned9589
+
+LinkedIn: https:www.linkedin.com/in/juned-bhutto-80b71435a
+
+⭐ If you like this project, feel free to star the repository.
